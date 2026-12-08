@@ -13,35 +13,91 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.	Launch Autodesk Fusion 360 and start a new Part Design file. Choose the
+Front view (XY Plane) and click Create Sketch to move into the sketching
+workspace.
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+2.	In the same sketch, draw horizontal reference lines starting from the centre
+point and extending to both sides. Make one line 47 mm long towards the
+left and another 47 mm long towards the right, so that the required
+reference positions are fixed for the sketch.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.	In the central area, select the Circle – Center Diameter Circle tool and
+draw the two concentric middle circles. Use the Sketch Dimension tool to
+set their diameters to Ø40 mm and Ø66 mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+<img width="277" height="442" alt="image" src="https://github.com/user-attachments/assets/6bab87a2-0bd5-4771-9747-667f258be31f" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4.	Draw a small circle of 6 mm radius at the proper location around the
+central circular feature. Then apply the Circular Pattern command so that
+there are six equally spaced circles in total around the centre.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+5.	Apply the Trim tool to cut away the unnecessary portions of the patterned
+circles and form the required central profile. Make sure the remaining
+circular segments are correctly placed and joined together.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+6.	Draw the required circles at the top, bottom and left-side locations as
+shown in the reference drawing. Locate them with the help of the
+horizontal and vertical reference lines drawn earlier.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+7.	Create a Ø128 mm circle and place it tangent to both the top circle and the
+middle circular region. Add the necessary tangent constraints, then trim
+away the unwanted parts of the large circle.
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+<img width="277" height="373" alt="image" src="https://github.com/user-attachments/assets/41caace7-0d77-46b1-95d6-80fe2f033763" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+8. Between the middle circular region and the left-side circular feature, draw a
+Ø40 mm circle. Make it tangent to the corresponding circular features and
+trim the surplus portion to obtain the required connecting curve
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+9. In the same way, draw the required Ø20 mm and Ø40 mm circles between
+the left-side and bottom circular features. Place them precisely by applying
+suitable tangent relationships and dimensions.
+
+10. Use the Trim command to delete all surplus parts of the circles and arcs
+that do not belong to the required outer profile. Confirm that the remaining
+curves join smoothly and continuously across the different circular
+features.
+
+<img width="266" height="407" alt="image" src="https://github.com/user-attachments/assets/9ca7f6e4-046a-4187-90a1-c70ce05f1f14" />
 
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+11.Inspect the left-side geometry closely and add the necessary geometric
+constraints, such as tangent, coincident, horizontal and vertical, wherever
+they are needed. This keeps the sketch in its correct shape and relative
+position.
+
+12. Select the finished left-side geometry and apply the Mirror command to
+generate the matching geometry on the right side. Choose the central
+vertical reference line as the mirror axis so that both sides stay
+symmetrical.
+
+13. Once mirrored, use the Trim tool wherever required to clear any
+overlapping or surplus portions. Check that every circle, arc and
+connecting curve agrees with the dimensions and overall shape of the
+reference drawing.
+
+14. As a last check, examine the whole sketch to confirm that all required
+dimensions, curves, circular features and constraints are properly applied
+and that the profile agrees with the reference drawing. After verification,
+click Finish Sketch and save the Fusion 360 design under the required file
+name.
+
+<img width="211" height="105" alt="image" src="https://github.com/user-attachments/assets/0f279935-c4e7-4276-a185-258ec83de930" />
+
+15. Once the sketch is finished, switch to the drawing workspace to plot the
+sketch to the ISO standard. Thus, the given drawing is successfully
+created using Autodesk Fusion 360.
+
+
+## SKETCHES
+
+<img width="577" height="387" alt="image" src="https://github.com/user-attachments/assets/41a3e43b-6d20-4ddd-8d8a-68794f0063cb" />
+
 
 ## OUTPUT
+
+<img width="591" height="413" alt="image" src="https://github.com/user-attachments/assets/67bed62b-c3e5-44cb-b3f9-657a46d30b7d" />
 
 
 ## RESULT
